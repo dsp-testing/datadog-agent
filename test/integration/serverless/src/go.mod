@@ -1,6 +1,6 @@
 module lambda-time
 
-go 1.18
+go 1.22
 
 require (
 	github.com/DataDog/datadog-lambda-go v1.11.1-0.20231030204701-7ec92619787d
@@ -17,7 +17,7 @@ require (
 	github.com/DataDog/go-tuf v1.0.1-0.5.2 // indirect
 	github.com/DataDog/sketches-go v1.4.1 // indirect
 	github.com/Microsoft/go-winio v0.5.2 // indirect
-	github.com/andybalholm/brotli v1.0.5 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/aws/aws-sdk-go v1.44.168 // indirect
 	github.com/aws/aws-sdk-go-v2 v1.18.0 // indirect
 	github.com/aws/aws-sdk-go-v2/config v1.18.21 // indirect
